@@ -1,4 +1,3 @@
-<div style="text-align: center">
 <h1>
   Sidebar
 </h1>
@@ -12,4 +11,3 @@
         <a href="https://github.com/FramedStone/SassyNic/wiki/Development-Guide">Development Guide</a>
   </details>
 </h3>
-</div>
