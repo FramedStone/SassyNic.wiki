@@ -1,8 +1,8 @@
-<h4>
+<h3>
 <details>
   <summary>Tutorial</summary>
       <a href="https://github.com/FramedStone/SassyNic/wiki/Timetable-Tool-Tutorial">Timetable Tool Tutorial</a>
       <br>
       <a href="https://github.com/FramedStone/SassyNic/wiki/How-To-Contribute">How To Contribute</a>
 </details>
-</h4>
+</h3>
