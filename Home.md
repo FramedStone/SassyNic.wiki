@@ -1,1 +1,1 @@
-Welcome to the SassyNic wiki!
+* [Requirements](https://github.com/FramedStone/SassyNic/wiki/Requirements)
