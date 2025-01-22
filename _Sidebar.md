@@ -4,5 +4,7 @@
       <a href="https://github.com/FramedStone/SassyNic/wiki/Timetable-Tool-Tutorial">Timetable Tool Tutorial</a>
       <br>
       <a href="https://github.com/FramedStone/SassyNic/wiki/How-To-Contribute">How To Contribute</a>
+      <br>
+      <a href="https://github.com/FramedStone/SassyNic/wiki/Development-Guide">Development Guide</a>
 </details>
 </h3>
