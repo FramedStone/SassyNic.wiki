@@ -5,8 +5,6 @@
         <br>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Installation">Installation</a>
   </details>
-</h3>
-<h3>
   <details>
     <summary>Tutorial</summary>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Timetable-Tool-Tutorial">Timetable Tool Tutorial</a>
