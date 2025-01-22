@@ -1,4 +1,11 @@
-<h3><a href="https://github.com/FramedStone/SassyNic/wiki/Requirements">Requirements</a></h3>
+<h3>
+  <details>
+    <summary>General</summary>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Requirements">Requirements</a>
+        <br>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/How-To-Contribute">Installation</a>
+  </details>
+</h3>
 <h3>
   <details>
     <summary>Tutorial</summary>
