@@ -1,3 +1,4 @@
-* [Tutorial](https://github.com/FramedStone/SassyNic/wiki/Tutorial)
-  * [Development Guide](https://github.com/FramedStone/SassyNic/wiki/Development-Guide)
-  * [How To Contribute](https://github.com/FramedStone/SassyNic/wiki/Contributing)
+<details>
+  <summary>Tutorial</summary>
+    <a href="https://github.com/FramedStone/SassyNic/wiki/Timetable-Tool-Tutorial">Timetable Tool Tutorial</a>
+</details>
