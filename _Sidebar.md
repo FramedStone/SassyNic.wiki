@@ -3,6 +3,12 @@
 </h1>
 <h3>
   <details>
+    <summary>General</summary>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Requirements">Requirements</a>
+        <br>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Installation">Installation</a>
+  </details>
+  <details>
     <summary>Tutorial</summary>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Timetable-Tool-Tutorial">Timetable Tool Tutorial</a>
         <br>
