@@ -3,7 +3,7 @@
     <summary>General</summary>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Requirements">Requirements</a>
         <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/How-To-Contribute">Installation</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Installation">Installation</a>
   </details>
 </h3>
 <h3>
