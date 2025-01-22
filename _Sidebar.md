@@ -3,6 +3,7 @@
 </h1>
 <h3>
   <a href="https://github.com/FramedStone/SassyNic/wiki">Home</a>
+  <br><br>
   <details>
     <summary>General</summary>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Requirements">Requirements</a>
