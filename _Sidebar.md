@@ -1,4 +1,4 @@
-<div style="center">
+<div text-align:"center">
 <h1>
   Sidebar
 </h1>
