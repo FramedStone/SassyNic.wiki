@@ -1,35 +1,35 @@
 <h3>
   <details>
     <summary>General</summary>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/General/Requirements">Requirements</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Requirements">Requirements</a>
         <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/General/Installation">Installation</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Installation">Installation</a>
   </details>
   <details>
     <summary>Tutorial</summary>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Tutorial/Timetable-Tool-Tutorial">Timetable Tool Tutorial</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Timetable-Tool-Tutorial">Timetable Tool Tutorial</a>
         <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Tutorial/How-To-Contribute">How To Contribute</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/How-To-Contribute">How To Contribute</a>
         <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Tutorial/Development-Guide">Development Guide</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Development-Guide">Development Guide</a>
   </details>
   <details>
     <summary>Disclaimer</summary>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer/Instructor-Filter">Instructor Filter</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Instructor-Filter">Instructor Filter</a>
         <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer/Data-Accuracy">Data Accuracy</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Data-Accuracy">Data Accuracy</a>
         <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer/CliC-Class-Crashing-Mechanism">CliC Class Crashing Mechanism</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/CliC-Class-Crashing-Mechanism">CliC Class Crashing Mechanism</a>
   </details>
   <details>
     <summary>Future Implementation</summary>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Future-Implementation/Index">Index</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Index">Index</a>
   </details>
   <details>
     <summary>Others</summary>
         <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Others/Donation">Donation</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Donation">Donation</a>
         <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Others/Collaboration">Collaboration</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Collaboration">Collaboration</a>
   </details>
 </h3>
