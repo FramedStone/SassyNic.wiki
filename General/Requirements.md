@@ -1,2 +1,0 @@
-- MMU student with **"Active"** current student status **ONLY**.
-- Chrome browser **ONLY** (for now).
