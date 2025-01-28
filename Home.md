@@ -27,7 +27,6 @@
   </details>
   <details>
     <summary>Others</summary>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Others/Example">Example</a>
         <br>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Others/Donation">Donation</a>
         <br>
