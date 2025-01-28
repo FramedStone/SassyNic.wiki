@@ -16,5 +16,9 @@
   <details>
     <summary>Disclaimer</summary>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer/Disclaimer">Disclaimer</a>
+        <br>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer/Privacy-Policy">Privacy Policy</a>
+        <br>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer/Terms-of-Service">Terms of Service</a>
   </details>
 </h3>
