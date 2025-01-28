@@ -27,6 +27,12 @@
         <a href="https://github.com/FramedStone/SassyNic/wiki/CliC-Class-Crashing-Mechanism">CliC Class Crashing Mechanism</a>
   </details>
   <details>
+      <summary>Algorithms</summary>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Backtracking">Backtracking</a>
+        <br>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Genetic">Genetic</a>
+  </details>
+  <details>
     <summary>Future Roadmap</summary>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Index">Index</a>
   </details>
