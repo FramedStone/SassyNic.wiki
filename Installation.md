@@ -4,6 +4,10 @@
 
 2. For ```beta/alpha``` version - Go to [Releases](https://github.com/FramedStone/SassyNic/releases), and follow [Development Guide](https://github.com/FramedStone/SassyNic/wiki/Development-Guide) to ```Load unpacked``` onto your associated browser.
 
+<br>
+
 3. For ```beta/alpha``` & ```stable``` version - You can also download ```crx``` or other ready files below.
+
+<br>
 
 #### CRX (For Chrome Browser)
