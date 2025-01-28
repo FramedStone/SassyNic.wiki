@@ -21,4 +21,12 @@
         <br>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer/Terms-of-Service">Terms of Service</a>
   </details>
+  <details>
+    <summary>Future Implementation</summary>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Future-Implementation/Future-Implementation-(Open-to-public-contribution)">Future Implementation (Open to public contribution)</a>
+  </details>
+  <details>
+    <summary>Others</summary>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Others/Example">Example</a>
+  </details>
 </h3>
