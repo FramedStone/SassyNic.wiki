@@ -1,7 +1,7 @@
 <h3>
   <details>
     <summary>General</summary>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/General/Requirements">Requirements</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/General/Requirements.md">Requirements</a>
         <br>
         <a href="https://github.com/FramedStone/SassyNic/wiki/General/Installation">Installation</a>
   </details>
