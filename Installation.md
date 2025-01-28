@@ -6,8 +6,11 @@
 
 <br>
 
-3. For ```beta/alpha``` & ```stable``` version - You can also download ```crx``` or other ready files below.
+3. For ```beta/alpha``` & ```stable``` version - You can also download ```crx``` or other ready files below. (I'm using [IPFS Pinata](https://pinata.cloud) to store these files)
 
 <br>
 
 #### CRX (For Chrome Browser)
+| Version | IPFS CID links          |
+| ------- | ------------------ |
+| v1.0.0-beta    | [link](https://gateway.pinata.cloud/ipfs/bafybeigw7dcwegwv7lcvy4u4vyed7gz5mtu4zawwnx2aull2giuhuw5qcy)                |
