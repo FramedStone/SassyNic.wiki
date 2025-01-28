@@ -6,7 +6,8 @@
 
 <br>
 
-3. For ```beta/alpha``` & ```stable``` version - You can also download ```crx``` or other ready files below. (I'm using [IPFS Pinata](https://pinata.cloud) to store these files)
+3. For ```beta/alpha``` & ```stable``` version - You can also download ```crx``` or other ready files below. Please checkout [Security Policy](https://github.com/FramedStone/SassyNic?tab=security-ov-file) before downloading!
+(I'm using [IPFS Pinata](https://pinata.cloud) to store these files)
 
 <br>
 
