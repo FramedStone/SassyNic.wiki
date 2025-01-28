@@ -8,4 +8,6 @@
 - Make sure the implementation that you're trying to make are NOT LISTED under <a href="https://github.com/users/FramedStone/projects/2">SassyNic Future Roadmap</a> and follow <a href="https://github.com/FramedStone/SassyNic/blob/main/.github/PULL_REQUEST_TEMPLATE.md">SassyNic Pull Request Template</a> to contribute. 
 - If the implementation(s) are complex which including ```big refractor```, ```big features``` and more. You may contact me through [Email](mailto:leeweixuan39@gmail.com) or [Discord](https://discordapp.com/users/329101286664306689) for further discussion.
 
+<br><br>
+
 #### Note: Always remember to ```fork``` the repository first before contributing to this project.
