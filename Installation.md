@@ -1,2 +1,1 @@
-
-example
+1. Go to Chrome Web Store and search up "SassyNic" -- [SassyNic](https://chromewebstore.google.com/detail/sassynic/ondokkiefflddbjpeecipmgmcbdkijgf?hl=en-GB&utm_source=ext_sidebar)
