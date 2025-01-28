@@ -15,18 +15,22 @@
   </details>
   <details>
     <summary>Disclaimer</summary>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer/Disclaimer">Disclaimer</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer/Instructor-Filter">Instructor Filter</a>
         <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer/Privacy-Policy">Privacy Policy</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer/Data-Accuracy">Data Accuracy</a>
         <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer/Terms-of-Service">Terms of Service</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer/CliC-Class-Crashing-Mechanism">CliC Class Crashing Mechanism</a>
   </details>
   <details>
     <summary>Future Implementation</summary>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Future-Implementation/Future-Implementation-(Open-to-public-contribution)">Future Implementation (Open to public contribution)</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Future-Implementation/Index">Index</a>
   </details>
   <details>
     <summary>Others</summary>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Others/Example">Example</a>
+        <br>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Others/Donation">Donation</a>
+        <br>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Others/Collaboration">Collaboration</a>
   </details>
 </h3>
