@@ -1,16 +1,20 @@
 <h3>
   <details>
     <summary>General</summary>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Requirements">Requirements</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/General/Requirements">Requirements</a>
         <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Installation">Installation</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/General/Installation">Installation</a>
   </details>
   <details>
     <summary>Tutorial</summary>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Timetable-Tool-Tutorial">Timetable Tool Tutorial</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Tutorial/Timetable-Tool-Tutorial">Timetable Tool Tutorial</a>
         <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/How-To-Contribute">How To Contribute</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Tutorial/How-To-Contribute">How To Contribute</a>
         <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Development-Guide">Development Guide</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Tutorial/Development-Guide">Development Guide</a>
+  </details>
+  <details>
+    <summary>Disclaimer</summary>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer/Disclaimer">Disclaimer</a>
   </details>
 </h3>

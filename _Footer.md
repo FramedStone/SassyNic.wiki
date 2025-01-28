@@ -1,1 +1,1 @@
-<strong> SassyNic | © 2025 FramedStone </strong> 
+<strong> SassyNic | © 2025 FramedStone </strong>
