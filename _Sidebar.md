@@ -51,6 +51,6 @@
         <br>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Collaboration">Collaboration</a>
         <br>
-        <a href="ttps://github.com/FramedStone/SassyNic/wiki/Error-Reference">Error Reference</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Error-Reference">Error Reference</a>
   </details>
 </h3>
