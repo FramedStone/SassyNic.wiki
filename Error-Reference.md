@@ -14,3 +14,5 @@
 
 <a id="1003"></a>
 ```1003_EXTRACTION_NO_CLASSES```
+- <b>Definition</b>: It means that either there's no classes data under the current subject, or all the classes are not able to ```enroll```. [<a href="https://github.com/FramedStone/SassyNic/wiki/Extraction">SassyNic's Logic</a>] 
+- <b>Solution(s)</b>
