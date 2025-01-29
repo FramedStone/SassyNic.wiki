@@ -11,3 +11,6 @@
 
 <a id="1002"></a>
 ```1002_EXTRACTION_NOT_WHITHIN_TERM```
+
+<a id="1003"></a>
+```1003_EXTRACTION_NO_CLASSES```
