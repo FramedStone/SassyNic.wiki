@@ -22,6 +22,14 @@
         <a href="https://github.com/FramedStone/SassyNic/wiki/CliC-Class-Crashing-Mechanism">CliC Class Crashing Mechanism</a>
   </details>
   <details>
+      <summary>SassyNic's Logic</summary>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Extraction">Extraction</a>
+        <br>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Pruning">Pruning</a>
+        <br>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Displaying">Displaying</a>
+  </details>
+  <details>
       <summary>Algorithms</summary>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Backtracking">Backtracking</a>
         <br>
