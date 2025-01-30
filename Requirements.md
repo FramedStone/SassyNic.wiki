@@ -1,3 +1,3 @@
 - MMU student with **"Active"** current student status **ONLY**.
-- Chrome browser (any version)
-- Mozilla Firefox (min `112.0`) 
+- Chrome browser - any version
+- Mozilla Firefox - minimum `112.0`
