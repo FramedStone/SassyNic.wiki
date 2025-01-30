@@ -42,7 +42,6 @@
   </details>
   <details>
     <summary>Others</summary>
-        <br>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Donation">Donation</a>
         <br>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Collaboration">Collaboration</a>
