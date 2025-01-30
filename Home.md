@@ -15,11 +15,7 @@
   </details>
   <details>
     <summary>Disclaimer</summary>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Instructor-Filter">Instructor Filter</a>
-        <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Data-Accuracy">Data Accuracy</a>
-        <br>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/CliC-Class-Crashing-Mechanism">CliC Class Crashing Mechanism</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Disclaimer">Index</a>
   </details>
   <details>
       <summary>SassyNic's Logic</summary>
@@ -37,7 +33,7 @@
   </details>
   <details>
     <summary>Future Roadmap</summary>
-        <a href="https://github.com/FramedStone/SassyNic/wiki/Index">Index</a>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Future-Roadmap">Index</a>
   </details>
   <details>
     <summary>Others</summary>
