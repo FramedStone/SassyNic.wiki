@@ -15,16 +15,23 @@
 1. **Fork the Repository**
     - Navigate to ```SassyNic``` and ```fork``` the repository (on top right), or by using [this](https://github.com/FramedStone/SassyNic/fork)
 
-2. **Understand SassyNic**
+2. **Clone the Forked Repository**
+    - After ```forking``` SassyNic, it should straighta way navigate to the forked repository.
+    - Clone the forked repository
+    ```https
+        git clone https://github.com/[YOUR_GITHUB_NAME]/SassyNic.git
+    ```
+
+3. **Understand SassyNic**
     - [Extraction](https://github.com/FramedStone/SassyNic/wiki/Extraction)
     - [Pruning](https://github.com/FramedStone/SassyNic/wiki/Pruning)
     - [Displaying](https://github.com/FramedStone/SassyNic/wiki/Displaying)
 
-3. **Understand Algorithm(s) used by SassyNic** (optional: Only if you're implementing algorithm(s) related stuffs)
+4. **Understand Algorithm(s) used by SassyNic** (optional: Only if you're implementing algorithm(s) related stuffs)
     - [Backtracking](https://github.com/FramedStone/SassyNic/wiki/Backtracking)
     - [Genetic](https://github.com/FramedStone/SassyNic/wiki/Genetic) *(Only ```fitness function(s)``` are being applied)*
 
-4. **Load, Test, Document and Create PR (Pull Request)**
+5. **Load, Test, Document and Create PR (Pull Request)**
     - Open Chrome browser and go to ```chrome://extensions/```
     - Enable Developer mode (toggle switch at the top right)
     - Click on ```Load unpacked``` and select the cloned repository
