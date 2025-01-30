@@ -9,6 +9,6 @@
 
 #### Start Implementing
 1. **Clone the Repository**  
-   ```batch
+   ```https
    git clone https://github.com/FramedStone/SassyNic.git
    ```
