@@ -12,3 +12,12 @@
    ```https
    git clone https://github.com/FramedStone/SassyNic.git
    ```
+
+2. **Understand SassyNic**
+    a. [Extraction](https://github.com/FramedStone/SassyNic/wiki/Extraction)
+    b. [Pruning](https://github.com/FramedStone/SassyNic/wiki/Pruning)
+    c. [Displaying](https://github.com/FramedStone/SassyNic/wiki/Displaying)
+
+3. **Understand Algorithm(s) used by SassyNic** (optional: Only if you're implementing algorithm(s) related stuffs)
+    a. [Backtracking](https://github.com/FramedStone/SassyNic/wiki/Backtracking)
+    b. [Genetic](https://github.com/FramedStone/SassyNic/wiki/Genetic) *(Only ```fitness function(s)``` are being applied)*
