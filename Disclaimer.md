@@ -15,6 +15,7 @@
 `SassyNic Data Accuracy`
 <p id="SassyNic-Data-Accuracy">
     Kindly note that <b>SassyNic</b> is an application/extension that is built on top of <a href="https://clic.mmu.edu.my">CliC</a>. Therefore, it's <b>HIGHLY DEPENDANT</b> on the Data & HTML structure that's provided by <a href="https://clic.mmu.edu.my">CliC</a>. Meaning that, any slight changes to the Data or HTML structure can or will <b>HIGHLY/DIRECTLY</b> affect the functionality of <b>SassyNic</b>, hence please use it at your own risk!
-    \n 
+</p>
+<p>
     <i>(For more information checkout SassyNic's Logic <a href="https://github.com/FramedStone/SassyNic/wiki/Extraction">Extraction</a>, <a href="https://github.com/FramedStone/SassyNic/wiki/Pruning">Pruning</a>, and also <a href="https://github.com/FramedStone/SassyNic/wiki/Displaying">Displaying</a>)</i>
-</P>
+</p>
