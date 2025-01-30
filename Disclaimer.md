@@ -19,3 +19,11 @@
 <p>
     <i>For more information checkout SassyNic's Logic <a href="https://github.com/FramedStone/SassyNic/wiki/Extraction">Extraction</a>, <a href="https://github.com/FramedStone/SassyNic/wiki/Pruning">Pruning</a>, and also <a href="https://github.com/FramedStone/SassyNic/wiki/Displaying">Displaying</a></i>
 </p>
+
+<br>
+
+`SassyNic Instructor Filter`
+<p id="SassyNic-Instructor-Filter">
+    Kindly note that the purpose of this filter is to allow students to choose/select the Instructor(s) that suits them the most!
+    Every Students has their own learning styles, and every Instructors has their own teaching styles.
+</p>
