@@ -18,6 +18,9 @@
 2. **Clone the Forked Repository**
     - After ```forking``` SassyNic, it should straighta way navigate to the forked repository.
     - Clone the forked repository
+
+    <br>
+    
     ```https
         git clone https://github.com/[YOUR_GITHUB_NAME]/SassyNic.git
     ```
