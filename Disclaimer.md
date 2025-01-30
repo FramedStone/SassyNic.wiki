@@ -1,5 +1,5 @@
 `CliC built in Class Crashing Mechanism`
-<p id="CliC-Class-Crashing-Mechanism"><a href="clic.mmu.edu.my">CliC</a> does has its built in Class Crashing Mechanism as of `30/1/2025`, where students can just follow these steps to change/swap current class(es) with other available class(es) that are filtered based on their current crafted timetable.</p>
+<p id="CliC-Class-Crashing-Mechanism"><a href="https://clic.mmu.edu.my">CliC</a> does has its built in Class Crashing Mechanism as of `30/1/2025`, where students can just follow these steps to change/swap current class(es) with other available class(es) that are filtered based on their current crafted timetable.</p>
 
 ```
     1. Go to Enrollment --> Shopping Cart
