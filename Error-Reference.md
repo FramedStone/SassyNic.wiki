@@ -11,6 +11,10 @@
 
 <a id="1002"></a>
 ```1002_EXTRACTION_NOT_WHITHIN_TERM```
+- <b>Definition</b>: It means that you have not navigate into any ```term``` section.
+- <b>Solution(s)</b>:
+    1. Kindly watch the ```tutorial video``` under [README.md](https://github.com/FramedStone/SassyNic?tab=readme-ov-file#readme)
+    2. Press ```cancel``` after clicking ```Start Extraction``` within the extension, it will also navigate you to the ```tutorial video```
 
 <a id="1003"></a>
 ```1003_EXTRACTION_NO_CLASSES```
