@@ -10,4 +10,4 @@
 
 <br><br>
 
-#### Note: Always remember to ```fork``` the repository first before contributing to this project.
+#### Note: Always remember to ```fork``` the repository first before contributing to this project. [Development Guide](https://github.com/FramedStone/SassyNic/wiki/Development-Guide)
