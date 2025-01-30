@@ -16,6 +16,8 @@
     1. Kindly watch the ```tutorial video``` under [README.md](https://github.com/FramedStone/SassyNic?tab=readme-ov-file#readme)
     2. Press ```cancel``` after clicking ```Start Extraction``` within the extension, it will also navigate you to the ```tutorial video```
 
+<br>
+
 <a id="1003"></a>
 ```1003_EXTRACTION_NO_CLASSES```
 - <b>Definition</b>: It means that either there's no classes data under the current subject, or all the classes are not able to ```enroll```. [<a href="https://github.com/FramedStone/SassyNic/wiki/Extraction">SassyNic's Logic</a>] 
