@@ -30,7 +30,5 @@
     - Open Chrome browser and go to ```chrome://extensions/```
     - Enable Developer mode (toggle switch at the top right)
     - Click on ```Load unpacked``` and select the cloned repository
-    - The extension should now be loaded in your browser
-    - Make proper ```Documentation``` by following [PULL_REQUEST_TEMPLATE](https://github.com/FramedStone/SassyNic/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
-
-**Happy Coding!!**
+    - ```Test``` the implemented version
+    - Make proper ```Documentation``` and create a ```Pull Request``` by following [PULL_REQUEST_TEMPLATE](https://github.com/FramedStone/SassyNic/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
