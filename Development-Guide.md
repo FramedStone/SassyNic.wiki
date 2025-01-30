@@ -25,3 +25,12 @@
 3. **Understand Algorithm(s) used by SassyNic** (optional: Only if you're implementing algorithm(s) related stuffs)
     - [Backtracking](https://github.com/FramedStone/SassyNic/wiki/Backtracking)
     - [Genetic](https://github.com/FramedStone/SassyNic/wiki/Genetic) *(Only ```fitness function(s)``` are being applied)*
+
+4. **Load, Test, Document and Create PR (Pull Request)**
+    - Open Chrome browser and go to ```chrome://extensions/```
+    - Enable Developer mode (toggle switch at the top right)
+    - Click on ```Load unpacked``` and select the cloned repository
+    - The extension should now be loaded in your browser
+    - Make proper ```Documentation``` by following [PULL_REQUEST_TEMPLATE](https://github.com/FramedStone/SassyNic/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
+
+**Happy Coding!!**
