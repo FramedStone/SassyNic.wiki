@@ -1,2 +1,9 @@
 `CliC built in Class Crashing Mechanism`
-> [CliC](clic.mmu.edu.my) does has its built in `Class Crashing Mechanism` 
+> [CliC](clic.mmu.edu.my) does has its built in Class Crashing Mechanism as of `30/1/2025`, where students can just follow these steps to change/swap current class(es) with other available class(es) that are filtered based on their current crafted timetable.
+
+```
+    1. Go to Enrollment --> Shopping Cart
+    2. Scroll to the most right hand side --> Click `Change Preferences` on the class that you want to swap/change
+    3. Expand `Alternative Options` --> Select/Tick the `checkbox` based on the class that you want to swap/change into
+    4. Press `save` button at the top right --> Confirm changes.
+```
