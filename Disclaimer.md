@@ -1,4 +1,7 @@
 `CliC built in Class Crashing Mechanism`
+
+<br>
+
 [CliC](clic.mmu.edu.my) does has its built in Class Crashing Mechanism as of `30/1/2025`, where students can just follow these steps to change/swap current class(es) with other available class(es) that are filtered based on their current crafted timetable.
 
 ```
