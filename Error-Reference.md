@@ -22,3 +22,6 @@
 ```1003_EXTRACTION_NO_CLASSES```
 - <b>Definition</b>: It means that either there's no classes data under the current subject, or all the classes are not able to ```enroll```. [<a href="https://github.com/FramedStone/SassyNic/wiki/Extraction">SassyNic's Logic</a>] 
 - <b>Solution(s)</b>
+    1. If it's during ```pre-enrollment period```, move this subject to ```Unassigned Courses``` first.
+    2. If it's during ```enrollment period```, kindly check if you have added the correct subject that you're taking to the planner.
+    3. If ```none``` of the solutions above work, kindly wait for ```CliC``` to update the particular subject's classes data. 
