@@ -12,10 +12,8 @@
 <br>
 
 ## Start Implementing
-1. **Clone the Repository**  
-   ```https
-   git clone https://github.com/FramedStone/SassyNic.git
-   ```
+1. **Fork the Repository**
+    - Navigate to ```SassyNic``` and ```fork``` the repository (on top right), or by using [this](https://github.com/FramedStone/SassyNic/fork)
 
 2. **Understand SassyNic**
     - [Extraction](https://github.com/FramedStone/SassyNic/wiki/Extraction)
