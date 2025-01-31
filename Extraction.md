@@ -2,7 +2,7 @@
 Due to `service_worker/background scripts` and `content_scripts` each having different behaviors:
 - `service_worker/background scripts` in **SassyNic** are used to monitor web browser's tabs changes, such as tab's "updated", "refreshed", "closed" info and more. It also uses *dynamic script injection* with `executeScript` to interact with DOM's elements as some of the DOM's elements are generated dynamically or restricted by [CSP (Content Security Policy)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP).
 
-- `content_scripts` are *pre-injected* into the DOM, in **SassyNic** they are mainly used to interact with DOM's elements by utilising `MutationObserver` to observe and detect wether the associated element(s).
+- `content_scripts` are *pre-injected* into the DOM, in **SassyNic** they are mainly used to interact with DOM's elements by utilising `MutationObserver` to observe and detect the associated element(s).
 
 - The key concepts of detection(s) and navigation(s) in **SassyNic** resolves around these `3` things:
     1. [Message Passing](https://developer.chrome.com/docs/extensions/develop/concepts/messaging)
