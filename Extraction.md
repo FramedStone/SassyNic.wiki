@@ -3,8 +3,8 @@ In **SassyNic**, the extension will only extract the class details where their D
 
 <br>
 
-    1. `.psc_disabled` - normally in `CliC`, classes that are not able to enroll will be added with this attribute.
-    2. `status === 'Close'` - it makes sense to only extract classes where their *status === 'Open'* as those are the only claases that students are able to enroll into.
+1. `.psc_disabled` - normally in `CliC`, classes that are not able to enroll will be added with this attribute.
+2. `status === 'Close'` - it makes sense to only extract classes where their *status === 'Open'* as those are the only claases that students are able to enroll into.
 
 <br>
 
