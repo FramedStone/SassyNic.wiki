@@ -26,5 +26,10 @@ In **SassyNic** `chrome.scripting.executeScript / browser.scripting.executeScrip
 
 <br>
 
-### Extra: Promise.race()
+### Promise.race()
 In **SassyNic** [extraction.js](https://github.com/FramedStone/SassyNic/blob/main/extension/scripts/extraction.js), there's a part that utilise [Promise.race()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/race) to take actions accordingly based on the first promise being `resolved`, as extraction process within **SassyNic** are not sequential execution.
+
+### How SassyNic extract class details from `CliC`
+In **SassyNic**, the extension will only extract the class details where their DOM **DO NOT** have these attributes or content:
+    1. `.psc_disabled` - normally in `CliC`, classes that are not able to enroll will be added with this attribute.
+    2. `status === 'Close'` - it makes sense to only extract classes where their *status === 'Open'* as those are the only claases that students are able to enroll into.
