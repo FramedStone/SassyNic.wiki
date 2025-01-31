@@ -13,9 +13,10 @@
 
 #### Note: Kindly checkout [Security Policy](https://github.com/FramedStone/SassyNic?tab=security-ov-file) before downloading! 
 #### CRX (For Chrome Browser)
-| Version | IPFS CID links          |
+| Version | IPFS CID links     |
 | ------- | ------------------ |
-| v1.0.0-beta    | [link](https://gateway.pinata.cloud/ipfs/bafybeigw7dcwegwv7lcvy4u4vyed7gz5mtu4zawwnx2aull2giuhuw5qcy) |
-| v1.0.1-beta    | [link](https://gateway.pinata.cloud/ipfs/bafybeichn3wqze5da7z4xrd5ph7kqp4nthxeytjhvv5gqvldwbi72d7zoe) |
-| v1.0.2-beta    | [link](https://gateway.pinata.cloud/ipfs/bafybeifnaat57xs66qschgbay4wanutol5qjt4f2ttob3idmgoj3uji7ni) |
-| v1.0.2-stable  | [link](https://gateway.pinata.cloud/ipfs/bafybeigv5xgmbmls5j64uf4vioe6vnek2qtvnkubjmq22yw6yh25jkowfu) |
+
+### .xpi (For Firefox Browser)
+| Version | .xpi file(s)       |
+| ------- | ------------------ |
+| v1.1.3  |                    |
