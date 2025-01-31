@@ -24,5 +24,7 @@ In **SassyNic**, there's a helper function within **extraction.js** called `wait
 ### executeScript
 In **SassyNic** `chrome.scripting.executeScript / browser.scripting.executeScript` (*Chrome / Mozilla Firefox*) are mainly used to dynamically injecting script(s) into the DOM as some of the element(s) are dynamically generated and some of the elements are restrcited by [CSP (Content Security Policy)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP), hence we couldn't interact those elements with `content_scripts` as they are *pre-injected* before the DOM is fully loaded.
 
+<br>
+
 ### Extra: Promise.race()
 In **SassyNic** [extraction.js](https://github.com/FramedStone/SassyNic/blob/main/extension/scripts/extraction.js), there's a part that utilise [Promise.race()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/race) to take actions accordingly based on the first promise being `resolved`, as extraction process within **SassyNic** are not sequential execution.
