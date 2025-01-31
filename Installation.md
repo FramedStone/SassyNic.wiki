@@ -17,6 +17,5 @@
 | ------- | ------------------ |
 
 ### .xpi (For Firefox Browser)
-| Version | .xpi file(s)       |
+| Version | IPFS CID links     |
 | ------- | ------------------ |
-| v1.1.3  |                    |
