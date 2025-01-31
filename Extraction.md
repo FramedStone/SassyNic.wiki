@@ -4,7 +4,7 @@ Due to `service_worker/background scripts` and `content_scripts` each having dif
 
 - `content_scripts` are *pre-injected* into the DOM, in **SassyNic** they are mainly used to interact with DOM's elements by utilising `MutationObserver` to observe and detect wether the associated element(s) are interactable.
 
-- The key concepts of detection(s) and navigation(s) resolves around these `3` things:
+- The key concepts of detection(s) and navigation(s) in **SassyNic** resolves around these `3` things:
     1. [Message Passing](https://developer.chrome.com/docs/extensions/develop/concepts/messaging)
     2. [MutationObserver](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver)
     3. [executeScript](https://developer.chrome.com/docs/extensions/reference/api/scripting)
