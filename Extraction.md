@@ -1,3 +1,10 @@
+### How SassyNic extract class details from `CliC`
+In **SassyNic**, the extension will only extract the class details where their DOM **DO NOT** have these attributes or content:
+    1. `.psc_disabled` - normally in `CliC`, classes that are not able to enroll will be added with this attribute.
+    2. `status === 'Close'` - it makes sense to only extract classes where their *status === 'Open'* as those are the only claases that students are able to enroll into.
+
+<br>
+
 ### How SassyNic detects and nagivates through elements?
 Due to `service_worker/background scripts` and `content_scripts` each having different behaviors:
 - `service_worker/background scripts` in **SassyNic** are used to monitor web browser's tabs changes, such as tab's "updated", "refreshed", "closed" info and more. It also uses *dynamic script injection* with `executeScript` to interact with DOM's elements as some of the DOM's elements are generated dynamically or restricted by [CSP (Content Security Policy)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP).
@@ -28,8 +35,3 @@ In **SassyNic** `chrome.scripting.executeScript / browser.scripting.executeScrip
 
 ### Promise.race()
 In **SassyNic** [extraction.js](https://github.com/FramedStone/SassyNic/blob/main/extension/scripts/extraction.js), there's a part that utilise [Promise.race()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/race) to take actions accordingly based on the first promise being `resolved`, as extraction process within **SassyNic** are not sequential execution.
-
-### How SassyNic extract class details from `CliC`
-In **SassyNic**, the extension will only extract the class details where their DOM **DO NOT** have these attributes or content:
-    1. `.psc_disabled` - normally in `CliC`, classes that are not able to enroll will be added with this attribute.
-    2. `status === 'Close'` - it makes sense to only extract classes where their *status === 'Open'* as those are the only claases that students are able to enroll into.
