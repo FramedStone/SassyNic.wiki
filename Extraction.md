@@ -18,3 +18,8 @@ In **SassyNic**,`service_worker/background scripts`, `popup scripts` and `conten
 
 ### MutationObserver
 In **SassyNic**, there's a helper function within **extraction.js** called `waitForElement`, it utilises a built-in function in **JavaScript** to watch for changes being made to the [DOM (Document Object Model)](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model) tree. By implementing this helper function, it reduce redundancy of recreating `MutationObserver` object manually everytime and offers parameters to setup `MutationObserver` more easily. (checkout the function's header in [extraction.js](https://github.com/FramedStone/SassyNic/blob/main/extension/scripts/extraction.js) for more detail information regarding how to use it)
+
+<br>
+
+### executeScript
+In **SassyNic** `chrome.scripting.executeScript / browser.scripting.executeScript` (*Chrome / Mozilla Firefox*) are mainly used to dynamically injecting script(s) into the DOM as some of the element(s) are dynamically generated and some of the elements are restrcited by [CSP (Content Security Policy)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP), hence we couldn't interact those elements with `content_scripts` as they are *pre-injected* before the DOM is fully loaded.
