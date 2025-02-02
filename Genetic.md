@@ -1,0 +1,1 @@
+**SassyNic** uses [Genetic Algorithm](https://www.geeksforgeeks.org/genetic-algorithms/)'s fitness score section
