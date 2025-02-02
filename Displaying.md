@@ -3,6 +3,8 @@ In **SassyNic**, the generated combinations using `Backtracking Algorithm` will 
 
 (File(s) to reference: [timetable.html](https://github.com/FramedStone/SassyNic/blob/main/extension/timetable/timetable.html), [timetable.js](https://github.com/FramedStone/SassyNic/blob/main/extension/timetable/timetable.js), [table.js](https://github.com/FramedStone/SassyNic/blob/main/extension/scripts/helpers/table.js), [filters.js](https://github.com/FramedStone/SassyNic/blob/main/extension/scripts/helpers/filters.js), [fitness.js](https://github.com/FramedStone/SassyNic/blob/main/extension/scripts/helpers/fitness.js))
 
+<br>
+
 ### How Genetic Algorithm / Evolutionary Algorithm is applied in SassyNic
 Although **SassyNic** structure methodology is considered as [NP-Hard](https://klu.ai/glossary/np-hardness) problem, it's possible to utilise [Genetic Algorithm](https://www.geeksforgeeks.org/genetic-algorithms/) fitness score section to try and get as close as possible to `global optima`. 
 
