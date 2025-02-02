@@ -43,7 +43,5 @@ The `Final Fitness Score`'s equation in this case would be `Objective * (1 - Pen
 
 - `delta` = deviation time frame
 
-<br>
-
 ![Time Penalty Function](time-penalty-function.png)
 <p align="center"><em>Figure 3.2: Day Filter Penalty Function</em></p>
