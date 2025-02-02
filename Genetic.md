@@ -53,7 +53,7 @@ The `Final Fitness Score`'s equation in this case would be `Objective * (1 - Pen
 ![Class Gap Penalty Function](class-gap-penalty-function.png)
 <p align="center"><em>Figure 5.2: Class Gap Filter Penalty Function</em></p>
 
-##### `Final Fitnes Score` for this filter = `Objective - Penalty`.
+##### `Final Fitnes Score` for Class Gap Filter = `Objective - Penalty`.
 
 #### Instructor Filter
 ![Instructor Filter Objective Function](instructor-objective-function.png)
