@@ -10,7 +10,7 @@ It's essentially calculated `fitness score` without applying `penalty function`,
 Each filter's `weight` will be distributed accordingly such as `w(p) > w(p+1)` and `summation of w(p) = 1`, where `p = priority` and `p > 1`, or else `weight(p) = 1` if `p = 1` and only if `p != 0`.
 
 ![Raw Fitness Function](raw-fitness-function.png)
-<p align="center"><em>Figure 1: Backtracking Algorithm</em></p>
+<p align="center"><em>Figure 1: Raw Fitness Function Equation</em></p>
 
 <br>
 
@@ -21,4 +21,8 @@ It's essentially calculated `fitness score` after applying `penalty function`, w
 - `soft contraint(s)` will return based on each `R (restriction/constraint)`'s normalised weight(s) in this case, such as `normalised weight(s) = w(p) / total of filters` and `p > 1` or else `normalised weight(p) = 1` if `p = 1` and only if `p != 0`.
 
 ![Final Fitness Function](final-fitness-function.png)
-<p align="center"><em>Figure 2: Backtracking Algorithm</em></p>
+<p align="center"><em>Figure 2: Final Fitnes Function Equation</em></p>
+
+### Objective & Penalty Functions for each filters
+![Day Objective Function](day-objective-function.png)
+<p align="center"><em>Figure 3: Day Filter Objective Function</em></p>
