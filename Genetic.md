@@ -18,7 +18,7 @@ Each filter's `weight` will be distributed accordingly such as `w(p) > w(p+1)` a
 It's essentially calculated `fitness score` after applying `penalty function`, where each `penalty function(s)` can be applied with `hard constraint(s)` or `soft constraint(s)` or `both`.
 
 - `hard constraint(s)` will always return **0** if penalty are given, **1** if no penalty are given.
-- `soft contraint(s)` will return based on each `R (restriction/constraint)`'s `normalised weight(s)` in this case, such as `normalised weight(s) = w(p) / total of filters`.
+- `soft contraint(s)` will return based on each `R (restriction/constraint)`'s normalised weight(s) in this case, such as `normalised weight(s) = w(p) / total of filters`.
 
 ![Final Fitness Function](final-fitness-function.png)
 <p align="center"><em>Figure 2: Backtracking Algorithm</em></p>
