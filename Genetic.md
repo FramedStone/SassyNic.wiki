@@ -4,5 +4,5 @@ All the `fitness function(s)` are manually crafted based on these **2** formula:
 ![Raw Fitness Function](raw-fitness-function.png)
 <p align="center"><em>Figure 1: Backtracking Algorithm</em></p>
 
-![Final Fitness Function](final-fitnes-function.png)
+![Final Fitness Function](final-fitness-function.png)
 <p align="center"><em>Figure 2: Backtracking Algorithm</em></p>
