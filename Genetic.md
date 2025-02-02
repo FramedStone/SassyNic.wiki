@@ -20,11 +20,16 @@ It's essentially calculated `fitness score` after applying `penalty function`, w
 - `hard constraint(s)` will always return **0** if penalty are given, **1** if no penalty are given.
 - `soft contraint(s)` will return based on each `R (restriction/constraint)`'s normalised weight(s) in this case, such as `normalised weight(s) = w(p) / total of filters` and `p > 1` or else `normalised weight(p) = 1` if `p = 1` and only if `p != 0`.
 
+The `Final Fitness Score`'s equation in this case would be `Objective * (1 - Penalty)`.
+
 ![Final Fitness Function](final-fitness-function.png)
 <p align="center"><em>Figure 2: Final Fitnes Function Equation</em></p>
 
 <br>
 
-### Objective & Penalty Functions for each filters
+### Objective & Penalty Functions for each filters:w
 ![Day Objective Function](day-objective-function.png)
-<p align="center"><em>Figure 3: Day Filter Objective Function</em></p>
+<p align="center"><em>Figure 3.1: Day Filter Objective Function</em></p>
+
+![Day Penalty Function](day-penalty-function.png)
+<p align="center"><em>Figure 3.2: Day Filter Penalty Function</em></p>
