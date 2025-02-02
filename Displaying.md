@@ -1,0 +1,5 @@
+### How SassyNic display & allow users to manipulate the data
+In **SassyNic**, the generated combinations using `Backtracking Algorithm` will be shown as a timmetable format with each combination/set having their own initial `fitness score` for users to manipulate them with built in filters. Each combination will then be sorted again according with their new `fintess score` after each setting made by users within each filters.
+
+### Genetic Algorithm / Evolutionary Algorithm
+As **SassyNic** structure methodology is considered as [NP-Hard](https://klu.ai/glossary/np-hardness) problem, hence it's only possible to utilise [Genetic Algorithm](https://www.geeksforgeeks.org/genetic-algorithms/) fitness score section to try and get as close as possible to `global optima`. (*Due to the way `CliC ` bundle each class details, therefore we don't have to use Genetic Algorithm's Mutation or Pathfinding part*)
