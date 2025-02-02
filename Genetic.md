@@ -23,6 +23,8 @@ It's essentially calculated `fitness score` after applying `penalty function`, w
 ![Final Fitness Function](final-fitness-function.png)
 <p align="center"><em>Figure 2: Final Fitnes Function Equation</em></p>
 
+<br>
+
 ### Objective & Penalty Functions for each filters
 ![Day Objective Function](day-objective-function.png)
 <p align="center"><em>Figure 3: Day Filter Objective Function</em></p>
