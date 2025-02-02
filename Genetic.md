@@ -2,7 +2,7 @@
 
 <br>
 
-All the `fitness function(s)` are manually crafted based on these **2** formula: 
+All the `fitness function(s)` are manually crafted based on these **2** formula [Raw Fitness & Final Fitness Function](https://en.wikipedia.org/wiki/Fitness_function): 
 
 ##### `Raw Fitness Function` 
 It's essentially calculated `fitness score` without applying `penalty function`, `O` in this case refers to each filter's `Objective Function` where each filter(s) will be applied with their own `weight(s)` based on their **priority**. 
