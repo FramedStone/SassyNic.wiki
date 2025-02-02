@@ -27,7 +27,7 @@ The `Final Fitness Score`'s equation in this case would be `Objective * (1 - Pen
 
 <br>
 
-### Objective & Penalty Functions for each filters:w
+### Objective & Penalty Functions for each filters
 ![Day Objective Function](day-objective-function.png)
 <p align="center"><em>Figure 3.1: Day Filter Objective Function</em></p>
 
