@@ -1,5 +1,5 @@
 ### How SassyNic prune the extracted data/class details from `CliC`
-In **SassyNic** [background.js](https://github.com/FramedStone/SassyNic/blob/main/extension/scripts/background.js) there's two functions `backtrack_` and `backtrack` that serves the first part of **pruning** the data. It uses [Backtracking Algorithm](https://www.geeksforgeeks.org/introduction-to-backtracking-2/) to **path-find** all the possible timetable combiinations.
+In **SassyNic** [background.js](https://github.com/FramedStone/SassyNic/blob/main/extension/scripts/background.js) there's two functions `backtrack_` and `backtrack` that serves the part of **pruning** the data. It uses [Backtracking Algorithm](https://www.geeksforgeeks.org/introduction-to-backtracking-2/) to **path-find** all the possible timetable combiinations.
 
 <br>
 
