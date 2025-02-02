@@ -12,6 +12,8 @@ Each filter's `weight` will be distributed accordingly such as `w(p) > w(p+1)` a
 ![Raw Fitness Function](raw-fitness-function.png)
 <p align="center"><em>Figure 1: Backtracking Algorithm</em></p>
 
+<br>
+
 ##### `Final Fitness Function`
 It's essentially calculated `fitness score` after applying `penalty function`, where each `penalty function(s)` can be applied with `hard constraint(s)`, `soft constraint(s)` or `both`.
 
