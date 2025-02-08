@@ -9,7 +9,7 @@
     3. Expand `Alternative Options` --> Select/Tick the `checkbox` based on the class that you want to swap/change into
     4. Press `save` button at the top right --> Confirm changes.
 ```
-
+<br>
 
 `SassyNic Data Accuracy`
 <p id="SassyNic-Data-Accuracy">
