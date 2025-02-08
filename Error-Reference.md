@@ -25,3 +25,13 @@
     1. If it's during ```pre-enrollment period```, move this subject to ```Unassigned Courses``` first.
     2. If it's during ```enrollment period```, kindly check if you have added the correct subject that you're taking to the planner.
     3. If ```none``` of the solutions above work, kindly wait for ```CliC``` to update the particular subject's classes data. 
+
+<br>
+
+### OTP
+<a id="2001"></a>
+```2001_OTP_NOT_FOUND```
+- <b>Definition</b>: It means that you're not logged into ```Outlook``` using ```MMU``` school email in the current browser
+- <b>Solution(s)</b>
+    1. Log into ```Outlook``` using your ```MMU``` school email.
+    2. If you're logged into your account using ```MMU``` school email in the current browser, kindly raise an issue using [Issue/Bug Report](https://github.com/FramedStone/SassyNic/issues/new?template=bug_report.md).
