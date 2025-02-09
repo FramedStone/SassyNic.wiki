@@ -16,7 +16,7 @@
     - Navigate to ```SassyNic``` and ```fork``` the repository (on top right), or by using [this](https://github.com/FramedStone/SassyNic/fork)
 
 2. **Clone the Forked Repository**
-    - After ```forking``` SassyNic, it should straighta way navigate to the forked repository.
+    - After ```forking``` SassyNic, it should straight away navigate to the forked repository.
     - Clone the forked repository
 
     <br>
