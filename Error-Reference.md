@@ -13,7 +13,7 @@
 ```1002_EXTRACTION_NOT_WHITHIN_TERM```
 - <b>Definition</b>: It means that you have not navigate into any ```term``` section.
 - <b>Solution(s)</b>:
-    1. Kindly watch the ```tutorial video``` under [README.md](https://github.com/FramedStone/SassyNic?tab=readme-ov-file#readme)
+    1. Kindly watch the ```tutorial video``` under [Timetable Tool Tutorial](https://github.com/FramedStone/SassyNic/wiki/Timetable-Tool-Tutorial)
     2. Press ```cancel``` after clicking ```Start Extraction``` within the extension, it will also navigate you to the ```tutorial video```
 
 <br>
