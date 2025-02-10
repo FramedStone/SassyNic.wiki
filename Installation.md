@@ -24,5 +24,5 @@
 ### SassyNic - Universal
 | Version | IPFS CID links     |
 | ------- | ------------------ |
-| v1.0.3  | [link](https://www.google.com/search?q=ipfs+gateway&rlz=1C1CHBD_enMY1092MY1093&oq=ipfs+gateway&gs_lcrp=EgZjaHJvbWUyDggAEEUYORhDGIAEGIoFMgcIARAAGIAEMgwIAhAAGBQYhwIYgAQyBwgDEAAYgAQyCAgEEAAYFhgeMggIBRAAGBYYHjIICAYQABgWGB4yCAgHEAAYFhgeMggICBAAGBYYHjIICAkQABgWGB7SAQgxNDE1ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8) |
+| v1.0.3  | [link](https://ipfs.io/ipfs/bafkreid4gfxn5sqsa3m7672tlx3pfhdv6en72nqleohpuxcn5gcitmmnau) |
 
