@@ -12,6 +12,9 @@
 <br>
 
 #### Note: Kindly checkout [Security Policy](https://github.com/FramedStone/SassyNic?tab=security-ov-file) before downloading! 
+
+***
+
 ### SassyNic - Student
 #### .xpi (For Firefox Browser)
 | Version | IPFS CID links     |
