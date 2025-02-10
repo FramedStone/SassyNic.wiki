@@ -6,7 +6,7 @@
 
 <br>
 
-3. For ```beta/alpha``` & ```stable``` version - You can also download ```crx``` or other ready files below. 
+3. For ```beta/alpha``` & ```stable``` version - You can also download ```.xpi``` files for `Firefox` browser too. 
 (I'm using [IPFS Pinata](https://pinata.cloud) to store these files)
 
 <br>
