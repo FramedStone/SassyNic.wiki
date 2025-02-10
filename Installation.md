@@ -22,6 +22,7 @@
 | ------- | ------------------ |
 
 ### SassyNic - Universal
+#### .xpi (For Firefox Browser)
 | Version | IPFS CID links     |
 | ------- | ------------------ |
 | v1.0.3  | [link](https://ipfs.io/ipfs/bafkreibgpotcw3lzi376gqgoygyaqnc5aw2jwz2efkxfcp5p7uvjinbzua) |
