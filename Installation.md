@@ -20,6 +20,7 @@
 ### .xpi (For Firefox Browser)
 | Version | IPFS CID links     |
 | ------- | ------------------ |
+| v3.3.3  | [link](https://ipfs.io/ipfs/bafybeic4s7jepmqeojcxnue6y2rlp72luukgdiiox4abbuu2zwkmnoqg3m) |
 
 <br>
 
