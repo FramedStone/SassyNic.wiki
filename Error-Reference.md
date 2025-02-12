@@ -35,3 +35,17 @@
 - <b>Solution(s)</b>
     1. Log into ```Outlook``` using your ```MMU``` school email.
     2. If you're logged into your account using ```MMU``` school email in the current browser, kindly raise an issue using [Issue/Bug Report](https://github.com/FramedStone/SassyNic/issues/new?template=bug_report.md).
+
+<br>
+
+### TIMETABLE
+<a id="3001"></a>
+```3001_TIMETABLE_SUBJECT_NOT_AVAILABLE```
+- <b>Definition</b>: It means that the classes that are shown within the dialog has no available classes to `enroll`. 
+<br>(Either all the classes within associated subject(s) are not able to `click` or the status is `Closed`)
+- <b>Solution(s)</b>
+    1. Remove it from the current term grouping to `Unassigned Courses`.
+    2. If the dialog doesn't show any subjects within it, kindly take a `screenshot` and then raise an issue using [Issue/Bug Report](https://github.com/FramedStone/SassyNic/issues/new?template=bug_report.md).
+
+<b>!! IMPORTANT !!</b>: Once you have removed it from the current term grouping, please note that you would have to manually enroll that specific subject(s) later on, and you *might* have to re-adjust your timetable accordingly if classes' time are crashing with each other.
+
