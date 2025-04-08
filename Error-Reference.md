@@ -42,7 +42,7 @@
 <a id="3001"></a>
 ```3001_TIMETABLE_SUBJECT_NOT_AVAILABLE```
 - <b>Definition</b>: It means that the classes that are shown within the dialog has no available classes to `enroll`. 
-<br>(Either all the classes within associated subject(s) are not able to `click` or the status is `Closed`)
+<br>(Either all the classes within associated subject(s) are not able to `click`, status is `Closed`, or `seats` are full)
 - <b>Solution(s)</b>
     1. Remove it from the current term grouping to `Unassigned Courses` --> run the 'Start Extraction' again using the extension.
     2. If the dialog doesn't show any subjects within it, kindly take a `screenshot` and then raise an issue using [Issue/Bug Report](https://github.com/FramedStone/SassyNic/issues/new?template=bug_report.md).
