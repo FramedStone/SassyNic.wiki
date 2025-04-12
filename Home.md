@@ -9,6 +9,8 @@
     <summary>Tutorial</summary>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Timetable-Tool-Tutorial">Timetable Tool Tutorial</a>
         <br>
+        <a href="https://github.com/FramedStone/SassyNic/wiki/Auto-Group-Subjects-Grouping-Tutorial">Auto Subjects Grouping Tutorial</a>
+        <br>
         <a href="https://github.com/FramedStone/SassyNic/wiki/Auto-OTP-Extractor-Tutorial">Auto OTP Extractor Tutorial</a>
         <br>
         <a href="https://github.com/FramedStone/SassyNic/wiki/How-To-Contribute">How To Contribute</a>
