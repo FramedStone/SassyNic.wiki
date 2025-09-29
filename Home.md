@@ -51,5 +51,6 @@
 </h3>
 
 ## CLiC Web Scrapping & SassyNic Core
-[structure-diagram.md](https://github.com/user-attachments/files/22596657/structure-diagram.md)
+Fun fact: the hardest part of `SassyNic` is not the calculation or algorithms, it's actually the web scrapping part as things constantly gets changed. Hence [Extraction](https://github.com/FramedStone/SassyNic/wiki/Extraction) is usually where the maintenance are needed the most, rest are assured once the correct data gets parsed into `SassyNic Core`.
+
 <img width="831" height="699" alt="image" src="https://github.com/user-attachments/assets/4b7fbceb-c3e7-42e0-9119-03e9034a0eec" />
