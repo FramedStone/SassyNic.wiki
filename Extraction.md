@@ -34,4 +34,4 @@ In **SassyNic** `chrome.scripting.executeScript / browser.scripting.executeScrip
 <br>
 
 ### Promise.race()
-In **SassyNic** [extraction.js](https://github.com/FramedStone/SassyNic/blob/main/extension/scripts/extraction.js), there's a part that utilise [Promise.race()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/race) to take actions accordingly based on the first promise being `resolved`, as extraction process within **SassyNic** are not sequential execution.
+In **SassyNic** [extraction.js](https://github.com/FramedStone/SassyNic/blob/main/SassyNic-Student/extension/scripts/extraction.js), there's a part that utilise [Promise.race()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/race) to take actions accordingly based on the first promise being `resolved`, as extraction process within **SassyNic** are not sequential execution.
