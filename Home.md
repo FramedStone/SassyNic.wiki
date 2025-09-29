@@ -49,3 +49,7 @@
         <a href="https://github.com/FramedStone/SassyNic/wiki/Error-Reference">Error Reference</a>
   </details>
 </h3>
+
+## CLiC Web Scrapping & SassyNic Core
+[structure-diagram.md](https://github.com/user-attachments/files/22596657/structure-diagram.md)
+<img width="831" height="699" alt="image" src="https://github.com/user-attachments/assets/4b7fbceb-c3e7-42e0-9119-03e9034a0eec" />
